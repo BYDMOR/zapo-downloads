@@ -1,0 +1,18 @@
+{
+    "type":  "beta",
+    "schema":  1,
+    "revision":  1798559339,
+    "version":  "10.1.0-beta.2",
+    "code":  18,
+    "sha256":  "67566ceef329d1bf940bb4e41845e5f51dbcd0ed55d6623f802805316dfebe38",
+    "size":  5396112,
+    "minSdk":  24,
+    "channel":  "beta",
+    "publishedAt":  "2026-12-29",
+    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.2/ZAPO.apk",
+    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.2/ZAPO.apk",
+    "notes":  "גרסת בטא לטלוויזיה ולטלפון. תצוגה מקדימה חיה, תמיכה ב־HLS וב־MPEG‑TS בהתאם למכשיר, מדריך Xtream ו־XMLTV ועדכונים חתומים מתוך ZAPO.",
+    "disabled":  false,
+    "signature":  "ULihHFOC0HYIa6r6KuTRNos0hHRhLr9CbJiFWtdJlT9B5fKbS3pL/rBXxE63yLV2NoQnTitY9pByajowQue4c+wAfyiWLaLO56BMNmcCQkMhPZM5XAgJaTYIM85JNFtl6L6GKiW0bHV3YOr0yAivfrzZv8+X+rBcRTOvBLnb7DP969gWRw0HBXGfBX9Du6cMxmxiWFZptfko/h/foyp2rXc6yF4f8iGEic7IcnavDQelz7BuXfVS7TejZ1dL+yiVPHxDCd9WlL7v4mlNgTmA00529BYpJljEFopceYSo/ZuWUWiBEXp/TjVEBv/vEau8P1INiF61NTG+MI6/4GAuarfUd2uACOGj+ZHoZUq4Lb/ipb6h7u84COhsfFfOuD3iabq86ZknGjHAIFAlipJrwjFJ3yPjB/VmWhDXYrcbPLl/7KlnH1y3h5N3TTFNBbds29bmSWzv1JhHaflySpgu6lA8Jxz8EzGQUghk9J9OeUSK8G9V9YmiWFwDyR7p4Nhc",
+    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg1NTkzMzksInZlcnNpb24iOiIxMC4xLjAtYmV0YS4yIiwiY29kZSI6MTgsInNoYTI1NiI6IjY3NTY2Y2VlZjMyOWQxYmY5NDBiYjRlNDE4NDVlNWY1MWRiY2QwZWQ1NWQ2NjIzZjgwMjgwNTMxNmRmZWJlMzgiLCJzaXplIjo1Mzk2MTEyLCJtaW5TZGsiOjI0LCJjaGFubmVsIjoiYmV0YSIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0yOSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9CWURNT1IvemFwby1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEuMC1iZXRhLjIvWkFQTy5hcGsiLCJvdGFVcmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS4yL1pBUE8uYXBrIiwibm90ZXMiOiLXkteo16HXqiDXkdeY15Ag15zXmNec15XXldeZ15bXmdeUINeV15zXmNec16TXldefLiDXqtem15XXkteUINee16fXk9eZ157XlCDXl9eZ15QsINeq157Xmdeb15Qg15HWvkhMUyDXldeR1r5NUEVH4oCRVFMg15HXlNeq15DXnSDXnNee15vXqdeZ16gsINee15PXqNeZ15ogWHRyZWFtINeV1r5YTUxUViDXldei15PXm9eV16DXmdedINeX16rXldee15nXnSDXnteq15XXmiBaQVBPLiIsImRpc2FibGVkIjpmYWxzZX0="
+}
