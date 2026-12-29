@@ -1,0 +1,24 @@
+{
+    "schema":  1,
+    "type":  "android",
+    "revision":  1,
+    "timeoutMs":  10000,
+    "retry":  1,
+    "aliases":  {
+                    "כאן11":  "kan11",
+                    "קשת12":  "channel12",
+                    "רשת13":  "channel13",
+                    "עכשיו14":  "channel14"
+                },
+    "logos":  {
+
+              },
+    "web":  {
+
+            },
+    "xmltv":  "",
+    "minCode":  13,
+    "webEnabled":  true,
+    "signature":  "h0c/On8/5iIbKadL2BjPufRzfF4UE1KHPJIsc6llfD2P8lCIHImZGycmt60pN/uu09Cvux8+1gC2pbYZqWaiDqHrLBu6/PQmpriQUU5ZgqnwZZTs0+QN30DjPwvJANAbxTPvW20U6PVjBNNYOq0hGjR6y4C6y8/GNtttlmjQFZq3yGlPpCbui5n7l4PhfcmDrvqs+53x8Itq34UTb9V+wcqlh4RTDkohVGtEZVNHuNRbVLn5eb/ErTTYD3o7pjWbTwlbCkwC18S2FJ5Ai5ZdPDv+aZzUnd6rVn1eBxLmRGzJB83iDOaYzhkAuART4JqTQiQr9j8UtOE9tGon9K+yj83vQVpmB/ycragrtDcd7hG6TKFNowfeAdM7pktrcc+R6opN7x48UMNQeTP1WcSv9DpIt9roGwDDOFEVtDjNdd5t7eeeaC5K+ii6Q6CB0AVhZTNI7Sb+SoM3B4wT+m0/6GuiEMichHHLVN9hETonTDEBPFOKkVOqZx1Lh7wXhV8q",
+    "payload":  "eyJzY2hlbWEiOjEsInR5cGUiOiJhbmRyb2lkIiwicmV2aXNpb24iOjEsInRpbWVvdXRNcyI6MTAwMDAsInJldHJ5IjoxLCJhbGlhc2VzIjp7Iteb15DXnzExIjoia2FuMTEiLCLXp9ep16oxMiI6ImNoYW5uZWwxMiIsIteo16nXqjEzIjoiY2hhbm5lbDEzIiwi16LXm9ep15nXlTE0IjoiY2hhbm5lbDE0In0sImxvZ29zIjp7fSwid2ViIjp7fSwieG1sdHYiOiIiLCJtaW5Db2RlIjoxMywid2ViRW5hYmxlZCI6dHJ1ZX0="
+}
