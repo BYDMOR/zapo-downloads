@@ -1,18 +1,18 @@
 {
     "type":  "beta",
     "schema":  1,
-    "revision":  1798624426,
-    "version":  "10.1.0-beta.3",
-    "code":  19,
-    "sha256":  "485b3f05a5c043dbf2a1aedacb605df6cb4cea23da5d2ae4495de9c0970e17a4",
+    "revision":  1798624671,
+    "version":  "10.1.0-beta.4",
+    "code":  20,
+    "sha256":  "d9754b662312d7b8562b88a3184f7c5a5638cd6a2a1592ac65ab47817d7f23ec",
     "size":  10145184,
     "minSdk":  24,
     "channel":  "beta",
     "publishedAt":  "2026-12-30",
-    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.3/ZAPO.apk",
-    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.3/ZAPO.apk",
-    "notes":  "Android TV · מסך בית קולנועי עם תצוגה חיה, ניווט בשלט, בחירת ערוצים בתמונות, זפזופ ולוח שידורים. עיצוב חדש להגדרות, למקורות ולעדכונים.",
+    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.4/ZAPO.apk",
+    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.4/ZAPO.apk",
+    "notes":  "Android TV · מסך בית קולנועי עם תצוגה חיה, זפזופ, לוח שידורים ובחירת מקור. שיפור הניווט בשלט בזמן הורדה והתקנה של עדכונים.",
     "disabled":  false,
-    "signature":  "G1zh4yrN0rbTEpHej9dLywhW7ucvqR6PaGIse8XdMFTJcjFORlkSf+tyNh4d3GIgYJ/81y2b3gW+MbGaTgooEaRGK4HvTwZa+/WpXRh4dqbTsD51nCp9jrpIzMtUqDmspmSR6eZ3jbCz4mgYVC1esq69Nk0gGfEkQPClmEwoFebtHFTD+vo/9YJ8Hw7cl31q0cUOIgd1SgVJvJExwJCJiq2GByqgxolXe9qz382QxcWOpucRyXL8+U85CwXPRTjl/0UGSevNWhGM/J7dlpTD9iFIcBfWIqTuGll8fmUZuYkwsGnkArtMU1hU97muH7H8fOwmNMfzebZ2GJfd7oNdai+5dkvRb/s76z14OsJN3eZOHI7Zj5aNi4+0nhz1XP5uWogsa9fESfa1nU4j7fYJcDhFctm5auAp9rLZEslRv2ybBnKze9mxNRjWoUi3o0DLeJbdzmBTcMGJm1JlPOcAb4KUmAUvMnYT9JJYwcKcDnlSlYI4ValZ6kR0uo1lQd7g",
-    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg2MjQ0MjYsInZlcnNpb24iOiIxMC4xLjAtYmV0YS4zIiwiY29kZSI6MTksInNoYTI1NiI6IjQ4NWIzZjA1YTVjMDQzZGJmMmExYWVkYWNiNjA1ZGY2Y2I0Y2VhMjNkYTVkMmFlNDQ5NWRlOWMwOTcwZTE3YTQiLCJzaXplIjoxMDE0NTE4NCwibWluU2RrIjoyNCwiY2hhbm5lbCI6ImJldGEiLCJwdWJsaXNoZWRBdCI6IjIwMjYtMTItMzAiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS4zL1pBUE8uYXBrIiwib3RhVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL0JZRE1PUi96YXBvLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92MTAuMS4wLWJldGEuMy9aQVBPLmFwayIsIm5vdGVzIjoiQW5kcm9pZCBUViDCtyDXnteh15og15HXmdeqINen15XXnNeg15XXoteZINei150g16rXpteV15LXlCDXl9eZ15QsINeg15nXldeV15gg15HXqdec15gsINeR15fXmdeo16og16LXqNeV16bXmdedINeR16rXnteV16DXldeqLCDXltek15bXldekINeV15zXldeXINep15nXk9eV16jXmdedLiDXoteZ16bXldeRINeX15PXqSDXnNeU15LXk9eo15XXqiwg15zXnten15XXqNeV16og15XXnNei15PXm9eV16DXmdedLiIsImRpc2FibGVkIjpmYWxzZX0="
+    "signature":  "pcNh12D/pulGQVYdAzSRp+21wWAPTWgPxGoS1OVE9cTE5PEvExkNaaewGYNZbAP2JVvIU9ttgeqFcGgJ/C4bpTp5DrqjXu7kyNTJMNPNfqe7bJc0qUmG/oJPHMkjqR4cZQUZCvqM3kIEcvbcPCXogqecoN/fL4lkb33v9TVJELSt/c5vu8zF3qN6xrE89z0d7gDICRcPt+00Fpl9+KU7XCAZ5zauclbeAQ+jTaQex3U1zAVh+Btw/guXAqnFtnctT2YFQBluu61k+tmBWtZeLabZwyQE40bpk/t7MPezuEr6eaZA0tw0ZK1dwAhEaBXUsroe40mSPY/FvuAEPGc2oZJvfTXdeGylju2iuUsuDXERb5lnAdkfCqRhO3z0asv2pbxoG18hxvLuwfD4ScIGIGGA1jCOqFERogjkyWgSoVNdewT3QDUOCSeS7/gxpBvAKgJjkAN9L6Ckda+H5p8OsAcGc3Zy9/xN6CZft12PgFxeSVobM6v36lncUK/Q5IpH",
+    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg2MjQ2NzEsInZlcnNpb24iOiIxMC4xLjAtYmV0YS40IiwiY29kZSI6MjAsInNoYTI1NiI6ImQ5NzU0YjY2MjMxMmQ3Yjg1NjJiODhhMzE4NGY3YzVhNTYzOGNkNmEyYTE1OTJhYzY1YWI0NzgxN2Q3ZjIzZWMiLCJzaXplIjoxMDE0NTE4NCwibWluU2RrIjoyNCwiY2hhbm5lbCI6ImJldGEiLCJwdWJsaXNoZWRBdCI6IjIwMjYtMTItMzAiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS40L1pBUE8uYXBrIiwib3RhVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL0JZRE1PUi96YXBvLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92MTAuMS4wLWJldGEuNC9aQVBPLmFwayIsIm5vdGVzIjoiQW5kcm9pZCBUViDCtyDXnteh15og15HXmdeqINen15XXnNeg15XXoteZINei150g16rXpteV15LXlCDXl9eZ15QsINeW16TXlteV16QsINec15XXlyDXqdeZ15PXldeo15nXnSDXldeR15fXmdeo16og157Xp9eV16guINep15nXpNeV16gg15TXoNeZ15XXldeYINeR16nXnNeYINeR15bXntefINeU15XXqNeT15Qg15XXlNeq16fXoNeUINep15wg16LXk9eb15XXoNeZ150uIiwiZGlzYWJsZWQiOmZhbHNlfQ=="
 }
