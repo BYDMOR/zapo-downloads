@@ -1,18 +1,18 @@
 {
     "type":  "beta",
     "schema":  1,
-    "revision":  1798624671,
-    "version":  "10.1.0-beta.4",
-    "code":  20,
-    "sha256":  "d9754b662312d7b8562b88a3184f7c5a5638cd6a2a1592ac65ab47817d7f23ec",
-    "size":  10145184,
+    "revision":  1798644293,
+    "version":  "10.1.0-beta.5",
+    "code":  21,
+    "sha256":  "e3182cfee093eeb6c42c75f933f921607a0694fde7452eae18c8d0ae21d7c92b",
+    "size":  10243739,
     "minSdk":  24,
     "channel":  "beta",
     "publishedAt":  "2026-12-30",
-    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.4/ZAPO.apk",
-    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.4/ZAPO.apk",
-    "notes":  "Android TV · מסך בית קולנועי עם תצוגה חיה, זפזופ, לוח שידורים ובחירת מקור. שיפור הניווט בשלט בזמן הורדה והתקנה של עדכונים.",
+    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.5/ZAPO.apk",
+    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.5/ZAPO.apk",
+    "notes":  "BYDM TV+ · לחיצה ארוכה על OK לתפריט מהיר, שמאלה לכל הערוצים, ימינה למועדפים ולמעלה או למטה להחלפת ערוץ. נעילת ערוץ בקוד דרך בקרת הורים.",
     "disabled":  false,
-    "signature":  "pcNh12D/pulGQVYdAzSRp+21wWAPTWgPxGoS1OVE9cTE5PEvExkNaaewGYNZbAP2JVvIU9ttgeqFcGgJ/C4bpTp5DrqjXu7kyNTJMNPNfqe7bJc0qUmG/oJPHMkjqR4cZQUZCvqM3kIEcvbcPCXogqecoN/fL4lkb33v9TVJELSt/c5vu8zF3qN6xrE89z0d7gDICRcPt+00Fpl9+KU7XCAZ5zauclbeAQ+jTaQex3U1zAVh+Btw/guXAqnFtnctT2YFQBluu61k+tmBWtZeLabZwyQE40bpk/t7MPezuEr6eaZA0tw0ZK1dwAhEaBXUsroe40mSPY/FvuAEPGc2oZJvfTXdeGylju2iuUsuDXERb5lnAdkfCqRhO3z0asv2pbxoG18hxvLuwfD4ScIGIGGA1jCOqFERogjkyWgSoVNdewT3QDUOCSeS7/gxpBvAKgJjkAN9L6Ckda+H5p8OsAcGc3Zy9/xN6CZft12PgFxeSVobM6v36lncUK/Q5IpH",
-    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg2MjQ2NzEsInZlcnNpb24iOiIxMC4xLjAtYmV0YS40IiwiY29kZSI6MjAsInNoYTI1NiI6ImQ5NzU0YjY2MjMxMmQ3Yjg1NjJiODhhMzE4NGY3YzVhNTYzOGNkNmEyYTE1OTJhYzY1YWI0NzgxN2Q3ZjIzZWMiLCJzaXplIjoxMDE0NTE4NCwibWluU2RrIjoyNCwiY2hhbm5lbCI6ImJldGEiLCJwdWJsaXNoZWRBdCI6IjIwMjYtMTItMzAiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS40L1pBUE8uYXBrIiwib3RhVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL0JZRE1PUi96YXBvLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92MTAuMS4wLWJldGEuNC9aQVBPLmFwayIsIm5vdGVzIjoiQW5kcm9pZCBUViDCtyDXnteh15og15HXmdeqINen15XXnNeg15XXoteZINei150g16rXpteV15LXlCDXl9eZ15QsINeW16TXlteV16QsINec15XXlyDXqdeZ15PXldeo15nXnSDXldeR15fXmdeo16og157Xp9eV16guINep15nXpNeV16gg15TXoNeZ15XXldeYINeR16nXnNeYINeR15bXntefINeU15XXqNeT15Qg15XXlNeq16fXoNeUINep15wg16LXk9eb15XXoNeZ150uIiwiZGlzYWJsZWQiOmZhbHNlfQ=="
+    "signature":  "hHTVP7ajVBAIlh9d983/tks7aF+Z9ICiEU+9SM6+scolY/17FWZeDrJAJxGUbtFK/6b8ZKEQTIC0vrBHPSPWY3NtYR0Pj8fxd4sJwZ83NmK3ai8XGBHb+ym6dSQMwSL3X6sFdUTYvb6nHcOqClcKzKfA4yX+ha9qXDxRmYdp/KLfaqP44HlSvDRLPCgYrQ9XMofLReSDQnySpikqp1oiAgUAmygGq7oZrMj/2lQhIQNmD4woj81oGntBIFIBEHdY5lWz8OVxO3w3Rf6ARA2jb78vN69CntaTXkW0BB5zzDtb4TTE0E4wEQwS3bBa9JJUEojrCEJw3X6JnMPtQK0vv76F8SOV5fA7obVsWSUVQ5w6fpNgQjS04Gvs0QIbsuMPJcZXR8uhc2vKmaeySIbsC2eTA4raWLZr/ULM/di1V1tDLE+yW3fEnyV9iXMrKvzGRZpXxsOW7f//Aqy1Aop9Y7P1jwBMiSAweg4LY4hryYMBMGfxJYMkzVY1EX127Y9q",
+    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg2NDQyOTMsInZlcnNpb24iOiIxMC4xLjAtYmV0YS41IiwiY29kZSI6MjEsInNoYTI1NiI6ImUzMTgyY2ZlZTA5M2VlYjZjNDJjNzVmOTMzZjkyMTYwN2EwNjk0ZmRlNzQ1MmVhZTE4YzhkMGFlMjFkN2M5MmIiLCJzaXplIjoxMDI0MzczOSwibWluU2RrIjoyNCwiY2hhbm5lbCI6ImJldGEiLCJwdWJsaXNoZWRBdCI6IjIwMjYtMTItMzAiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS41L1pBUE8uYXBrIiwib3RhVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL0JZRE1PUi96YXBvLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92MTAuMS4wLWJldGEuNS9aQVBPLmFwayIsIm5vdGVzIjoiQllETSBUVisgwrcg15zXl9eZ16bXlCDXkNeo15XXm9eUINei15wgT0sg15zXqtek16jXmdeYINee15TXmdeoLCDXqdee15DXnNeUINec15vXnCDXlNei16jXldem15nXnSwg15nXnteZ16DXlCDXnNee15XXoteT16TXmdedINeV15zXntei15zXlCDXkNeVINec157XmNeUINec15TXl9ec16TXqiDXoteo15XXpS4g16DXoteZ15zXqiDXoteo15XXpSDXkden15XXkyDXk9eo15og15HXp9eo16og15TXldeo15nXnS4iLCJkaXNhYmxlZCI6ZmFsc2V9"
 }
