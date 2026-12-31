@@ -1,18 +1,18 @@
 {
     "type":  "beta",
     "schema":  1,
-    "revision":  1798699038,
-    "version":  "10.1.0-beta.7",
-    "code":  23,
-    "sha256":  "a5ab4c274f535b88ab47784d05dc25ae7715ea58c78f98f27d05075e7d199810",
-    "size":  5647866,
+    "revision":  1798699854,
+    "version":  "10.1.0-beta.8",
+    "code":  24,
+    "sha256":  "96a8c08aebb17eb7bcd1866f0d521fe0013979777880054cd16f90cf79965b67",
+    "size":  5651962,
     "minSdk":  24,
     "channel":  "beta",
     "publishedAt":  "2026-12-31",
-    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.7/ZAPO.apk",
-    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.7/ZAPO.apk",
-    "notes":  "BYDM TV · טעינת לוגואים ברקע, איחוד בקשות כפולות ושמירת הרשימה הקודמת אם העדכון נכשל. בהגדרות ניגון ושמע ניתן לבחור איכות מועדפת לבחירה אוטומטית. בחירה ידנית לערוץ נשמרת.",
+    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.8/ZAPO.apk",
+    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.8/ZAPO.apk",
+    "notes":  "BYDM TV · תפריט מהיר חדש בלחיצה ארוכה על OK. חצים לבחירה, למטה למועדפים ולפעולות נוספות, OK לאישור וחזרה לסגירה. כולל לוח מספרים ובחירת שמע וכתוביות לפי זמינות.",
     "disabled":  false,
-    "signature":  "a8cP7ZjO+a2YZKG0viGnkcrn0uAd0SlrAlBXXN8RYreA7JnNbKpTo7ST4DLak5cqrGNCGpNrYioa2MhhCQ/0KIJPgw9yio0X5MeILFxDlu/cqq+jZ9Kbfwj9e4KQag61TJfRzmCgyuIjBT0aKPDQR1AWXXpOaZjA+X2d2rCcCB6k6hLmjWU9QYnRc67uoK3bhMeTMKZmokcRSgKlmRjtw/xmGi3s2khTggoF/GUvZQwpYbgT32W/FBYexyJilodrxQUC2l3Ub/1tKJ9uQ7pIEoPmK6Eutc3Q14KLxeqRgnnATaNRbfLZaMlG2AgLVXARsyabAWaDoc87KfT8hFhia0SVv3mVfMCeJKTSgPSOXPkNutmKdFMMB9mhYy7V8GZmLbtT3j5grBh1V7KwDvKU3egitcoQcHZHjCU6JxCPAvpEWwXNnkweYz6X+ANHF5VFS2tIQYr+AQJktjGnKsOb4WEr19yx+o3d0SXRWmskRrbIJixADIUSFsqWlkfL7N7f",
-    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg2OTkwMzgsInZlcnNpb24iOiIxMC4xLjAtYmV0YS43IiwiY29kZSI6MjMsInNoYTI1NiI6ImE1YWI0YzI3NGY1MzViODhhYjQ3Nzg0ZDA1ZGMyNWFlNzcxNWVhNThjNzhmOThmMjdkMDUwNzVlN2QxOTk4MTAiLCJzaXplIjo1NjQ3ODY2LCJtaW5TZGsiOjI0LCJjaGFubmVsIjoiYmV0YSIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0zMSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9CWURNT1IvemFwby1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEuMC1iZXRhLjcvWkFQTy5hcGsiLCJvdGFVcmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS43L1pBUE8uYXBrIiwibm90ZXMiOiJCWURNIFRWIMK3INeY16LXmdeg16og15zXldeS15XXkNeZ150g15HXqNen16IsINeQ15nXl9eV15Mg15HXp9ep15XXqiDXm9ek15XXnNeV16og15XXqdee15nXqNeqINeU16jXqdeZ157XlCDXlNen15XXk9ee16og15DXnSDXlNei15PXm9eV158g16DXm9ep15wuINeR15TXkteT16jXldeqINeg15nXkteV158g15XXqdee16Ig16DXmdeq158g15zXkdeX15XXqCDXkNeZ15vXldeqINee15XXoteT16TXqiDXnNeR15fXmdeo15Qg15DXldeY15XXnteY15nXqi4g15HXl9eZ16jXlCDXmdeT16DXmdeqINec16LXqNeV16Ug16DXqdee16jXqi4iLCJkaXNhYmxlZCI6ZmFsc2V9"
+    "signature":  "a/vRU3LbYuChzIZmgyIvRTGgMWxQd5aMvbJvf3VMp/TOCAF016wh5ntEkTI+UrouHYQw7HtUzkzJGtKENxyZa5XbnqSXqfSneAZDMGAeXJ/MPPHlyIqEDhRdab5WAFPr/q2jfQcxUAZqMU3aNkglB/mSIewREP9RIzeROVvDcpEJHylkfJ1oBSqs1CaNobzLfcASTE3jcQyKSRgauH/vzKfhoedyaYrg9IjzDGO1kg9JTgw9qZt9uhC3O70rmGGsPJoNKFWa11qyvWwSNG3hkizJMuROrtX2xyK6Gx3g6aQ9RpmokOexTRBKK1g0+tfpB+h31jn0WJS48CBATkIUxbN0v5Ejm1qm+rE/EZdTU0dnGv399yHrxZ+RZZhw7QGueKKsXJLkXpn3ZMTYTPmKCWOJAipDMGVcVaqpmx4PqYYUZ/JWmqE6RXQR5MXxizko6sRsWQgGfZISJ/zOhyIZlm+yGGt+U/1CAFP3302DuvcnuoEEFU4kcvH6SEkIcoJX",
+    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg2OTk4NTQsInZlcnNpb24iOiIxMC4xLjAtYmV0YS44IiwiY29kZSI6MjQsInNoYTI1NiI6Ijk2YThjMDhhZWJiMTdlYjdiY2QxODY2ZjBkNTIxZmUwMDEzOTc5Nzc3ODgwMDU0Y2QxNmY5MGNmNzk5NjViNjciLCJzaXplIjo1NjUxOTYyLCJtaW5TZGsiOjI0LCJjaGFubmVsIjoiYmV0YSIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0zMSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9CWURNT1IvemFwby1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEuMC1iZXRhLjgvWkFQTy5hcGsiLCJvdGFVcmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS44L1pBUE8uYXBrIiwibm90ZXMiOiJCWURNIFRWIMK3INeq16TXqNeZ15gg157XlNeZ16gg15fXk9epINeR15zXl9eZ16bXlCDXkNeo15XXm9eUINei15wgT0suINeX16bXmdedINec15HXl9eZ16jXlCwg15zXnteY15Qg15zXnteV16LXk9ek15nXnSDXldec16TXoteV15zXldeqINeg15XXodek15XXqiwgT0sg15zXkNeZ16nXldeoINeV15fXlteo15Qg15zXodeS15nXqNeULiDXm9eV15zXnCDXnNeV15cg157Xodek16jXmdedINeV15HXl9eZ16jXqiDXqdee16Ig15XXm9eq15XXkdeZ15XXqiDXnNek15kg15bXnteZ16DXldeqLiIsImRpc2FibGVkIjpmYWxzZX0="
 }
