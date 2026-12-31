@@ -1,18 +1,18 @@
 {
     "type":  "beta",
     "schema":  1,
-    "revision":  1798698532,
-    "version":  "10.1.0-beta.6",
-    "code":  22,
-    "sha256":  "43b6a0d5f19ebf720a7cb58377de132dbe49d5815249d79e6413495db8d05473",
-    "size":  5643770,
+    "revision":  1798699038,
+    "version":  "10.1.0-beta.7",
+    "code":  23,
+    "sha256":  "a5ab4c274f535b88ab47784d05dc25ae7715ea58c78f98f27d05075e7d199810",
+    "size":  5647866,
     "minSdk":  24,
     "channel":  "beta",
     "publishedAt":  "2026-12-31",
-    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.6/ZAPO.apk",
-    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.6/ZAPO.apk",
-    "notes":  "BYDM TV · החצים מדפדפים בלי להחליף ערוץ. OK לצפייה, לחיצה ארוכה לתפריט המהיר. CH+ ו־CH− מחליפים מיד. נגן מוקטן, מועדפים, נצפו לאחרונה, הגדרות ובקרת הורים. מומלץ לשנות את קוד ברירת המחדל.",
+    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.7/ZAPO.apk",
+    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.7/ZAPO.apk",
+    "notes":  "BYDM TV · טעינת לוגואים ברקע, איחוד בקשות כפולות ושמירת הרשימה הקודמת אם העדכון נכשל. בהגדרות ניגון ושמע ניתן לבחור איכות מועדפת לבחירה אוטומטית. בחירה ידנית לערוץ נשמרת.",
     "disabled":  false,
-    "signature":  "Wjoj07iwCZxNH7iFkoPOO7n3PifwLPAczLYsyQheVYCkpry79qPSDU+TvhSOUXuqOiObfLPcEgntsYw3bKIlMAbXVFyHlzpZaFJD0yOOpOV6p40MvNKAVEA+p7uDYXolNF/ExU9vln+wpBRhixtETajUb03nXOmt1M6YB34YO4Vq8WcO1POTV/eaOwd0msElXWzL8r6XzKyhON4d+Bd5pnedT9pVsdWlPDdC1KZSUrylIHW0wTYFRGaKeQllTdZLh0YJhxB4ji3XKm6lgfKFMzVtylfcDbiuVpg5IFXHZ522L3YtnqDyhAeA+Rzm9ji3srrD/z++MTyHiCj4EzoxMrlcZmyg+xlYmj8il29dGcJZb91z0brX8lWTEAda/Q+hDDA0mXh5r0XWEDT+5/g1YOR+Y6JRr7XXqCoxDmt7aC3aBe5A2XUuMohn2QB3LG5JnwvgHVKdJ7FrpUtXvAcgkR+cy1EVP3KXDj0sswLJ7ghKqWazrOIeoLVb9TuC+X3B",
-    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg2OTg1MzIsInZlcnNpb24iOiIxMC4xLjAtYmV0YS42IiwiY29kZSI6MjIsInNoYTI1NiI6IjQzYjZhMGQ1ZjE5ZWJmNzIwYTdjYjU4Mzc3ZGUxMzJkYmU0OWQ1ODE1MjQ5ZDc5ZTY0MTM0OTVkYjhkMDU0NzMiLCJzaXplIjo1NjQzNzcwLCJtaW5TZGsiOjI0LCJjaGFubmVsIjoiYmV0YSIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0zMSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9CWURNT1IvemFwby1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEuMC1iZXRhLjYvWkFQTy5hcGsiLCJvdGFVcmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS42L1pBUE8uYXBrIiwibm90ZXMiOiJCWURNIFRWIMK3INeU15fXpteZ150g157Xk9ek15PXpNeZ150g15HXnNeZINec15TXl9ec15nXoyDXoteo15XXpS4gT0sg15zXptek15nXmdeULCDXnNeX15nXpteUINeQ16jXldeb15Qg15zXqtek16jXmdeYINeU157XlNeZ16guIENIKyDXlda+Q0jiiJIg157Xl9ec15nXpNeZ150g157XmdeTLiDXoNeS158g157Xlden15jXnywg157Xldei15PXpNeZ150sINeg16bXpNeVINec15DXl9eo15XXoNeULCDXlNeS15PXqNeV16og15XXkden16jXqiDXlNeV16jXmdedLiDXnteV157XnNelINec16nXoNeV16og15DXqiDXp9eV15Mg15HXqNeZ16jXqiDXlNee15fXk9ecLiIsImRpc2FibGVkIjpmYWxzZX0="
+    "signature":  "a8cP7ZjO+a2YZKG0viGnkcrn0uAd0SlrAlBXXN8RYreA7JnNbKpTo7ST4DLak5cqrGNCGpNrYioa2MhhCQ/0KIJPgw9yio0X5MeILFxDlu/cqq+jZ9Kbfwj9e4KQag61TJfRzmCgyuIjBT0aKPDQR1AWXXpOaZjA+X2d2rCcCB6k6hLmjWU9QYnRc67uoK3bhMeTMKZmokcRSgKlmRjtw/xmGi3s2khTggoF/GUvZQwpYbgT32W/FBYexyJilodrxQUC2l3Ub/1tKJ9uQ7pIEoPmK6Eutc3Q14KLxeqRgnnATaNRbfLZaMlG2AgLVXARsyabAWaDoc87KfT8hFhia0SVv3mVfMCeJKTSgPSOXPkNutmKdFMMB9mhYy7V8GZmLbtT3j5grBh1V7KwDvKU3egitcoQcHZHjCU6JxCPAvpEWwXNnkweYz6X+ANHF5VFS2tIQYr+AQJktjGnKsOb4WEr19yx+o3d0SXRWmskRrbIJixADIUSFsqWlkfL7N7f",
+    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg2OTkwMzgsInZlcnNpb24iOiIxMC4xLjAtYmV0YS43IiwiY29kZSI6MjMsInNoYTI1NiI6ImE1YWI0YzI3NGY1MzViODhhYjQ3Nzg0ZDA1ZGMyNWFlNzcxNWVhNThjNzhmOThmMjdkMDUwNzVlN2QxOTk4MTAiLCJzaXplIjo1NjQ3ODY2LCJtaW5TZGsiOjI0LCJjaGFubmVsIjoiYmV0YSIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0zMSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9CWURNT1IvemFwby1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEuMC1iZXRhLjcvWkFQTy5hcGsiLCJvdGFVcmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS43L1pBUE8uYXBrIiwibm90ZXMiOiJCWURNIFRWIMK3INeY16LXmdeg16og15zXldeS15XXkNeZ150g15HXqNen16IsINeQ15nXl9eV15Mg15HXp9ep15XXqiDXm9ek15XXnNeV16og15XXqdee15nXqNeqINeU16jXqdeZ157XlCDXlNen15XXk9ee16og15DXnSDXlNei15PXm9eV158g16DXm9ep15wuINeR15TXkteT16jXldeqINeg15nXkteV158g15XXqdee16Ig16DXmdeq158g15zXkdeX15XXqCDXkNeZ15vXldeqINee15XXoteT16TXqiDXnNeR15fXmdeo15Qg15DXldeY15XXnteY15nXqi4g15HXl9eZ16jXlCDXmdeT16DXmdeqINec16LXqNeV16Ug16DXqdee16jXqi4iLCJkaXNhYmxlZCI6ZmFsc2V9"
 }
