@@ -1,18 +1,18 @@
 {
     "type":  "beta",
     "schema":  1,
-    "revision":  1798787928,
-    "version":  "10.1.0-beta.13",
-    "code":  29,
-    "sha256":  "20ad739c6027705e1efbcfe4ce186179efb6a2ffc986bc76581d92c266d315be",
+    "revision":  1798792367,
+    "version":  "10.1.0-beta.14",
+    "code":  30,
+    "sha256":  "40571625d4dc1487c133098f559685a6525ad98525eb007bbb0130c9ccf1a13a",
     "size":  5676612,
     "minSdk":  24,
     "channel":  "beta",
     "publishedAt":  "2027-01-01",
-    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.13/ZAPO.apk",
-    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.13/ZAPO.apk",
-    "notes":  "BYDM TV · פס שידור ומועדפים שקופים, ריווח משופר, תיקון מספרי ערוצים ישנים והגבלת הקטלוג ל־400 ערוצים.",
+    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.14/ZAPO.apk",
+    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.14/ZAPO.apk",
+    "notes":  "שלט הטלוויזיה: החיצים מציגים מידע ו־OK מעביר ערוץ. לחיצה ארוכה פותחת תפריט מהיר. שופרו החזרה לבית, טעינת הערוצים והפעלת ההגדרות.",
     "disabled":  false,
-    "signature":  "YfMmbDZ7NyXlegtupqBqAoSIRWGL5aIPmMLC+3skbuF1RWMl+cDXhcGGcpofXXhotymJm/X73N9jVBCVXb+CSMO9ebMFmPkWZB4E8E1Wy88QLeU4kZ0mOQGPJVx+7Swuu/zhyy37joA1swk888eg3hf2bnQxufPrefKyrjm2C5KJuRxY840wtWJ3Nik+otVwRAd61CPQtO0dcOOLYpWgaR9sp4mD7uBDfGMQycg6WV3aCuf9x5q93MIW36K4e236rbWoGss9Dxu1jhSSEBMarw5qVqXrrjSVyfvnW6NHW43qHWvYGojawMxr1yMHLuaVAwJjTyFuDsOwZ32n0du8YUMSwnf7aY/00XnNasBJ4pKFiJfnlTwv7Ji079gNmwm2PYpOnqpQldG6+5AU8WzfwbTiQjuBhBEN23+VGk59pcitbLKqxrgSseSrCa+uwHKmPKwN2OyLSKDkWPCrIt2/Vb5EUyAhFPUEmN7HXtQL3DKwSVfHnfVBpj2JnRd3oKsw",
-    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg3ODc5MjgsInZlcnNpb24iOiIxMC4xLjAtYmV0YS4xMyIsImNvZGUiOjI5LCJzaGEyNTYiOiIyMGFkNzM5YzYwMjc3MDVlMWVmYmNmZTRjZTE4NjE3OWVmYjZhMmZmYzk4NmJjNzY1ODFkOTJjMjY2ZDMxNWJlIiwic2l6ZSI6NTY3NjYxMiwibWluU2RrIjoyNCwiY2hhbm5lbCI6ImJldGEiLCJwdWJsaXNoZWRBdCI6IjIwMjctMDEtMDEiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS4xMy9aQVBPLmFwayIsIm90YVVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9CWURNT1IvemFwby1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEuMC1iZXRhLjEzL1pBUE8uYXBrIiwibm90ZXMiOiJCWURNIFRWIMK3INek16Eg16nXmdeT15XXqCDXldee15XXoteT16TXmdedINep16fXldek15nXnSwg16jXmdeV15XXlyDXntep15XXpNeoLCDXqteZ16fXldefINee16HXpNeo15kg16LXqNeV16bXmdedINeZ16nXoNeZ150g15XXlNeS15HXnNeqINeU16fXmNec15XXkiDXnNa+NDAwINei16jXldem15nXnS4iLCJkaXNhYmxlZCI6ZmFsc2V9"
+    "signature":  "KTNQPozoyi82JREVY83PsrrqPgor/25huc7qXWwfRDvph80g9hUe3gH9spm4n8bNP76i4FWzjDvg6HWdaU0eOL00YG7RWedN7IhUD8Yh26QLHGo8kNFN7qjMWsZRU0H9rrfe0b5MOzaU+a5hgN0N1sEgis6W19dneoN3uxYjmPfl9QhvCU4/HGPcpnHSw/DV8KTRwV3IU6AGYN/h3cFy+D9GB0FF0GeCXebc8y7fKBamJKRiuig0omhcPB0Hcld9cjJypmihdDCVFelsXS1DLXugaDk38Sx1nJ/SiEQn2D8WHKSTWOptrCc/B5sR0EgPgg3+aN0LBhpTgFUkKFDRkXbTI4toH0GK2pKYhqZ848uN6CfNu1ERLS5Kuy63SIxwwnPbNZaJBq/s6KgEzOyW9t10oa77ZX+nVHzhCtcHuDSJgDndA8CYrc9fa0oJ1AyzdWcGStbvMkMVwNvpYUcTglF3gnxSFZl3T97pkNqkY62of/xmYR+ETvzj+BEjZMyi",
+    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg3OTIzNjcsInZlcnNpb24iOiIxMC4xLjAtYmV0YS4xNCIsImNvZGUiOjMwLCJzaGEyNTYiOiI0MDU3MTYyNWQ0ZGMxNDg3YzEzMzA5OGY1NTk2ODVhNjUyNWFkOTg1MjVlYjAwN2JiYjAxMzBjOWNjZjFhMTNhIiwic2l6ZSI6NTY3NjYxMiwibWluU2RrIjoyNCwiY2hhbm5lbCI6ImJldGEiLCJwdWJsaXNoZWRBdCI6IjIwMjctMDEtMDEiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS4xNC9aQVBPLmFwayIsIm90YVVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9CWURNT1IvemFwby1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEuMC1iZXRhLjE0L1pBUE8uYXBrIiwibm90ZXMiOiLXqdec15gg15TXmNec15XXldeZ15bXmdeUOiDXlNeX15nXpteZ150g157XpteZ15LXmdedINee15nXk9eiINeV1r5PSyDXntei15HXmdeoINei16jXldelLiDXnNeX15nXpteUINeQ16jXldeb15Qg16TXldeq15fXqiDXqtek16jXmdeYINee15TXmdeoLiDXqdeV16TXqNeVINeU15fXlteo15Qg15zXkdeZ16osINeY16LXmdeg16og15TXoteo15XXpteZ150g15XXlNek16LXnNeqINeU15TXkteT16jXldeqLiIsImRpc2FibGVkIjpmYWxzZX0="
 }
