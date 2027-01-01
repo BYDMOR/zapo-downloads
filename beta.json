@@ -1,18 +1,18 @@
 {
     "type":  "beta",
     "schema":  1,
-    "revision":  1798798124,
-    "version":  "10.1.0-beta.17",
-    "code":  33,
-    "sha256":  "d2d38c01a2c241ee76bfa42e9266c9fd6f5e7d5e96bbfa897f6c3df6a2ae2599",
+    "revision":  1798798656,
+    "version":  "10.1.0-beta.18",
+    "code":  34,
+    "sha256":  "9b9ea37fa5abfbf2ce3cf06eb039fde0e55f0dc99e57fe11a57098d50ce1e308",
     "size":  5676612,
     "minSdk":  24,
     "channel":  "beta",
     "publishedAt":  "2027-01-01",
-    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.17/ZAPO.apk",
-    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.17/ZAPO.apk",
-    "notes":  "גרסה 10.1.0-beta.17: מסך הבית מציג עמודי ערוצים ברורים בגודל תקין, שמות הערוצים מופיעים מלאים, וניווט שמאל/ימין עובר בין כל עמודי הרשימה.",
+    "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.18/BYDM-TV.apk",
+    "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0-beta.18/BYDM-TV.apk",
+    "notes":  "גרסה 10.1.0-beta.18: המסך הראשי חוזר לתצוגת ערוצים ברורה בגודל תקין, כל שמות הערוצים מוצגים מלאה ולכל הקטלוג אין קיצוץ ל־400 ערוצים.",
     "disabled":  false,
-    "signature":  "eaeaWkK8jslnSMd7Jw+1OgnaJORBcurdqVD6puCIipr7t2yLMwQJPN3QJXbe29wiH2ak4I5qeIDo/5j4Wqu0pA62qquGYk+Ss4rCcnT/1vk87yVrb7RYBYV0YtoMRTYRQitm39U0pO+ZBb2K8YRs8DDSQN5yqdWtL8wOkl4/TVViSrqHN59xiuQA+x1v+5oMcBr1agDLoKvHZsnjOI7EZjspUqKJ21VYqhH4y0bW/UQc6Sb0IG4mwFvG8ZYlAfSSw+B0n1yUp1/M+5tqUnraU8q4KzjTMG929DoHv3jnuhLgaW1ck5DJz0+hIjn7FJx9mFy21y8W22MigJ8kGk3QIv2pI4tT1+aNu89PlTT8Fx2j1AXmBTvJVCTo6MVtIZBgnRt2Xj3AlhMKpbk+FSNRSN3MO1cM8wGyfalt6xE+8ExWbfR0agbY4TJPljr0Mzr6Ax0knd+fuZ7s6JT9f0IymrtGynT6yL8IDr6lxp17cz8utsm2UxnHFZFvvHTyNznR",
-    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg3OTgxMjQsInZlcnNpb24iOiIxMC4xLjAtYmV0YS4xNyIsImNvZGUiOjMzLCJzaGEyNTYiOiJkMmQzOGMwMWEyYzI0MWVlNzZiZmE0MmU5MjY2YzlmZDZmNWU3ZDVlOTZiYmZhODk3ZjZjM2RmNmEyYWUyNTk5Iiwic2l6ZSI6NTY3NjYxMiwibWluU2RrIjoyNCwiY2hhbm5lbCI6ImJldGEiLCJwdWJsaXNoZWRBdCI6IjIwMjctMDEtMDEiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS4xNy9aQVBPLmFwayIsIm90YVVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9CWURNT1IvemFwby1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEuMC1iZXRhLjE3L1pBUE8uYXBrIiwibm90ZXMiOiLXkteo16HXlCAxMC4xLjAtYmV0YS4xNzog157XodeaINeU15HXmdeqINee16bXmdeSINei157XldeT15kg16LXqNeV16bXmdedINeR16jXldeo15nXnSDXkdeS15XXk9ecINeq16fXmdefLCDXqdee15XXqiDXlNei16jXldem15nXnSDXnteV16TXmdei15nXnSDXntec15DXmdedLCDXldeg15nXldeV15gg16nXnteQ15wv15nXnteZ158g16LXldeR16gg15HXmdefINeb15wg16LXnteV15PXmSDXlNeo16nXmdee15QuIiwiZGlzYWJsZWQiOmZhbHNlfQ=="
+    "signature":  "ifDNrGQrrL8BjK9KsJ/ugxkbIXa27NrdFkr5osz8AhkBjPPdgUXVdvGd+KdddX9w39EHWKQfpK1rXG6xLiX0tf1+LpfrxcrmWJB3dt4euYuqovf/9lqk2mAX2JyjmUrEC1DugsO8Fr9AMlXbje6wRQuaT2/YM8vz04bz0Oe7T1di/5ogXd8XeRDqGXzFiCtLLwMnrwLlL3MSP/Y1V5A62HBJ4SEVwQ7twdncMoVImE+LlpVnCFfnz6puPqd95zgDk+cw15X+aY34cY2q4LlAT9tgDNPTQo3z3hnzpDevm5c7KGmaqoVkNuJ72ma4WLYlXiECEkJDMHh4GU1vgd/7lEkBsadzKOYeMLYX9TTzHlLXWzH2+Z4DkDRUGO89GUgIGBSzwoU1yvJatSj2eXZsNGPFQCg/RbkKQZlL1URAakMzW50Hv/5yPAEhr28HroXD9oYOrnUutg/wEoGQQM/XgV57jK25DPQVyC8xMF9gPhsUKbuT05B2Nx4tG1v4yydd",
+    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg3OTg2NTYsInZlcnNpb24iOiIxMC4xLjAtYmV0YS4xOCIsImNvZGUiOjM0LCJzaGEyNTYiOiI5YjllYTM3ZmE1YWJmYmYyY2UzY2YwNmViMDM5ZmRlMGU1NWYwZGM5OWU1N2ZlMTFhNTcwOThkNTBjZTFlMzA4Iiwic2l6ZSI6NTY3NjYxMiwibWluU2RrIjoyNCwiY2hhbm5lbCI6ImJldGEiLCJwdWJsaXNoZWRBdCI6IjIwMjctMDEtMDEiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vQllETU9SL3phcG8tZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3YxMC4xLjAtYmV0YS4xOC9CWURNLVRWLmFwayIsIm90YVVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9CWURNT1IvemFwby1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEuMC1iZXRhLjE4L0JZRE0tVFYuYXBrIiwibm90ZXMiOiLXkteo16HXlCAxMC4xLjAtYmV0YS4xODog15TXnteh15og15TXqNeQ16nXmSDXl9eV15bXqCDXnNeq16bXldeS16og16LXqNeV16bXmdedINeR16jXldeo15Qg15HXkteV15PXnCDXqten15nXnywg15vXnCDXqdee15XXqiDXlNei16jXldem15nXnSDXnteV16bXkteZ150g157XnNeQ15Qg15XXnNeb15wg15TXp9eY15zXldeSINeQ15nXnyDXp9eZ16bXldelINec1r40MDAg16LXqNeV16bXmdedLiIsImRpc2FibGVkIjpmYWxzZX0="
 }
