@@ -1,7 +1,7 @@
 {
     "type":  "beta",
     "schema":  1,
-    "revision":  1798796117,
+    "revision":  1798796193,
     "version":  "10.1.0",
     "code":  31,
     "sha256":  "d2cbb2d359c8eb5c77fecc962ecd992587cb34d5e36a2688cd86f0a992e94869",
@@ -11,8 +11,8 @@
     "publishedAt":  "2027-01-01",
     "url":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0/BYDM-TV.apk",
     "otaUrl":  "https://github.com/BYDMOR/zapo-downloads/releases/download/v10.1.0/BYDM-TV.apk",
-    "notes":  "שלט הטלוויזיה: החיצים מציגים מידע ו־OK מעביר ערוץ. לחיצה ארוכה פותחת תפריט מהיר. שופרו החזרה לבית, טעינת הערוצים והפעלת ההגדרות.",
+    "notes":  "גרסה 10.1.0 הרשמית זמינה כעדכון בטא אוטומטי. שיפור המסך הראשי ומנגנון ההורדה וההתקנה נכללים בגרסה זו.",
     "disabled":  false,
-    "signature":  "IdRnIvz6WJRm5f4NFF6rEwQ6CMJZBwGg3rbqUJCfVwJp0OZsUZHdg7JuXu/s0Pv/AA4WIQVYeGE/5VisAMopqJQVvCedW+9jvgrvUxHM9HeigmwKwYVBwmaeXz1k0Fna7aw6+TsYdTvbu/HD6PoZFiPupJDGVyPdtmwcgCa+UdY4aKgVGIUqmt1Z7PhOVkOfJepPArlOWizj9eqqzVe/VBboZdociM39CsdibdNxc4etDdlz0YEZ8gDARqXHeAsLRweUYgwaPIOEj0RgQrQ7HqK4xcLJM7iMFKivCXK4fAQFif81N/nEnyrU7ZJ8o1XgtiAADEpmRhzJVbfmW33lgMtw5RFSY5afx+iOs8bC7Xuz9GLTid/sIjscHnqbu80i7NMli7Cwjr1Vbd9P9aujhkp0jjo+Z0l3dHi/5/fL7RhLdpvKBTUXdJDL+GDinnxS3ibS5IUmSv97pQzsvBFzkxBpKpXRKbQ1SUeAsiGxzNN91e/elubl/RNP9UZ+ELPw",
-    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg3OTYxMTcsInZlcnNpb24iOiIxMC4xLjAiLCJjb2RlIjozMSwic2hhMjU2IjoiZDJjYmIyZDM1OWM4ZWI1Yzc3ZmVjYzk2MmVjZDk5MjU4N2NiMzRkNWUzNmEyNjg4Y2Q4NmYwYTk5MmU5NDg2OSIsInNpemUiOjU2NzY2MTIsIm1pblNkayI6MjQsImNoYW5uZWwiOiJiZXRhIiwicHVibGlzaGVkQXQiOiIyMDI3LTAxLTAxIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL0JZRE1PUi96YXBvLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92MTAuMS4wL0JZRE0tVFYuYXBrIiwib3RhVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL0JZRE1PUi96YXBvLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92MTAuMS4wL0JZRE0tVFYuYXBrIiwibm90ZXMiOiLXqdec15gg15TXmNec15XXldeZ15bXmdeUOiDXlNeX15nXpteZ150g157XpteZ15LXmdedINee15nXk9eiINeV1r5PSyDXntei15HXmdeoINei16jXldelLiDXnNeX15nXpteUINeQ16jXldeb15Qg16TXldeq15fXqiDXqtek16jXmdeYINee15TXmdeoLiDXqdeV16TXqNeVINeU15fXlteo15Qg15zXkdeZ16osINeY16LXmdeg16og15TXoteo15XXpteZ150g15XXlNek16LXnNeqINeU15TXkteT16jXldeqLiIsImRpc2FibGVkIjpmYWxzZX0="
+    "signature":  "A+sRz025ZQVMdhGvfO18sB9VsogX8UVIqFFUWwd6OKAkp1CI8ONJB0OwSqVIPtibI+1nJsInHmYGyWOfayBxKUcUool6pD7JvPIiHa7ytPL+G9G0ndELKpRMWo3Eg7jLmMBVSIjywMWpbahZuPTk3ZRTvtQjfzuV9l8l3x+XHZBdofMkSUdpsOG2Ru/yuwgVItjRVSQzju6HEIOp2VMrM8lMqwb14THwp5d8bFXxWmwOm1+7+p0JSTyZTja0QGHv78CKzKD0o5aFFgVBWeX5rzPRhFYSgQRXPqs+aIyX6soz31nr74pOyD5OId4tpOm2+ZxNhgrAKfWgIczAp37f6kPfJQxmVNFTtW+X3SOmfmDmm+tC3qBZDLM5C2GweZNhYAeGFCmxEBmfnzrV3UcCE/SLvxpC477R5ROmWE+BlU4J8mfReNnjJ6zjPLFWmNOQVZqNIuEVKdy+srlSuBS5nDAw+TXx7xTE+rW+WZPuspXXtDQSZqWRbYoNGYW4Jgow",
+    "payload":  "eyJ0eXBlIjoiYmV0YSIsInNjaGVtYSI6MSwicmV2aXNpb24iOjE3OTg3OTYxOTMsInZlcnNpb24iOiIxMC4xLjAiLCJjb2RlIjozMSwic2hhMjU2IjoiZDJjYmIyZDM1OWM4ZWI1Yzc3ZmVjYzk2MmVjZDk5MjU4N2NiMzRkNWUzNmEyNjg4Y2Q4NmYwYTk5MmU5NDg2OSIsInNpemUiOjU2NzY2MTIsIm1pblNkayI6MjQsImNoYW5uZWwiOiJiZXRhIiwicHVibGlzaGVkQXQiOiIyMDI3LTAxLTAxIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL0JZRE1PUi96YXBvLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92MTAuMS4wL0JZRE0tVFYuYXBrIiwib3RhVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL0JZRE1PUi96YXBvLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92MTAuMS4wL0JZRE0tVFYuYXBrIiwibm90ZXMiOiLXkteo16HXlCAxMC4xLjAg15TXqNep157XmdeqINeW157Xmdeg15Qg15vXoteT15vXldefINeR15jXkCDXkNeV15jXldee15jXmS4g16nXmdek15XXqCDXlNee16HXmiDXlNeo15DXqdeZINeV157XoNeS16DXldefINeU15TXldeo15PXlCDXldeU15TXqten16DXlCDXoNeb15zXnNeZ150g15HXkteo16HXlCDXlteVLiIsImRpc2FibGVkIjpmYWxzZX0="
 }
